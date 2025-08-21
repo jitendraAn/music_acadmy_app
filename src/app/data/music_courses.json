@@ -1,0 +1,62 @@
+{
+    "courses": [
+        {
+            "id": 1,
+            "title": "Guitar Basics",
+            "description": "Learn the fundamentals of playing the guitar.he fundamentals of playing ",
+            "duration": "4 weeks",
+            "price": "$99",
+            "image": "/images/guitar.jpg",
+            "instructor":"Jane Doe",
+            "isFeatured":true
+        },
+        {
+            "id": 2,
+            "title": "Piano for Beginners",
+            "description": "Start your piano journey with this beginner course.he fundamentals of playing the guitar.",
+            "duration": "6 weeks",
+            "price": "$129",
+            "image": "/images/piano.jpg",
+            "instructor":"John Smith",
+            "isFeatured":true
+        },
+        {
+            "id": 3,
+            "title": "Drum Mastery",
+            "description": "Become a master drummer with our expert-led course.",
+            "duration": "8 weeks",
+            "price": "$149",
+            "image": "/images/drums.jpg",
+            "instructor":"Alice Johnson",
+            "isFeatured":true
+        },{
+            "id": 4,
+            "title": "Violin Techniques",
+            "description": "Enhance your violin skills with advanced techniques.",
+            "duration": "5 weeks",
+            "price": "$119",
+            "image": "/images/violin.jpg",
+            "instructor":"Bob Brown",
+            "isFeatured":true
+        },
+        {
+            "id": 5,
+            "title": "Singing Essentials",
+            "description": "Learn the essentials of singing and vocal techniques.",
+            "duration": "3 weeks",
+            "price": "$89",
+            "image": "/images/singing.jpg",
+            "instructor":"Emily White",
+            "isFeatured":false
+        },{
+            "id": 6,
+            "title": "Music Theory Fundamentals",
+            "description": "Understand the basics of music theory and composition.",
+            "duration": "4 weeks",
+            "price": "$99",
+            "image": "/images/theory.jpg",
+            "instructor":"Michael Green",
+            "isFeatured":true
+        }
+    ]
+}
